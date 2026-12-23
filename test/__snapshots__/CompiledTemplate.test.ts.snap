@@ -82,52 +82,54 @@ Object {
           ],
         },
         Object {
-          "$class": "org.accordproject.commonmark@0.5.0.Item",
-          "nodes": Array [
-            Object {
-              "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
-              "nodes": Array [
-                Object {
-                  "$class": "org.accordproject.ciceromark@0.6.0.Variable",
-                  "name": "this",
-                  "value": "\\"Tenzin\\"",
-                },
-              ],
-            },
-          ],
-        },
-        Object {
-          "$class": "org.accordproject.commonmark@0.5.0.Item",
-          "nodes": Array [
-            Object {
-              "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
-              "nodes": Array [
-                Object {
-                  "$class": "org.accordproject.ciceromark@0.6.0.Variable",
-                  "name": "this",
-                  "value": "\\"Isaac\\"",
-                },
-              ],
-            },
-          ],
-        },
-        Object {
-          "$class": "org.accordproject.commonmark@0.5.0.Item",
-          "nodes": Array [
-            Object {
-              "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
-              "nodes": Array [
-                Object {
-                  "$class": "org.accordproject.ciceromark@0.6.0.Variable",
-                  "name": "this",
-                  "value": "\\"Mia\\"",
-                },
-              ],
-            },
-          ],
-        },
-        Object {
           "$class": "org.accordproject.commonmark@0.5.0.List",
+          "nodes": Array [
+            Object {
+              "$class": "org.accordproject.commonmark@0.5.0.Item",
+              "nodes": Array [
+                Object {
+                  "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
+                  "nodes": Array [
+                    Object {
+                      "$class": "org.accordproject.ciceromark@0.6.0.Variable",
+                      "name": "this",
+                      "value": "\\"Tenzin\\"",
+                    },
+                  ],
+                },
+              ],
+            },
+            Object {
+              "$class": "org.accordproject.commonmark@0.5.0.Item",
+              "nodes": Array [
+                Object {
+                  "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
+                  "nodes": Array [
+                    Object {
+                      "$class": "org.accordproject.ciceromark@0.6.0.Variable",
+                      "name": "this",
+                      "value": "\\"Isaac\\"",
+                    },
+                  ],
+                },
+              ],
+            },
+            Object {
+              "$class": "org.accordproject.commonmark@0.5.0.Item",
+              "nodes": Array [
+                Object {
+                  "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
+                  "nodes": Array [
+                    Object {
+                      "$class": "org.accordproject.ciceromark@0.6.0.Variable",
+                      "name": "this",
+                      "value": "\\"Mia\\"",
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
           "tight": "true",
           "type": "bullet",
         },
@@ -379,77 +381,79 @@ return result;
           ],
         },
         Object {
-          "$class": "org.accordproject.commonmark@0.5.0.Item",
-          "nodes": Array [
-            Object {
-              "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
-              "nodes": Array [
-                Object {
-                  "$class": "org.accordproject.commonmark@0.5.0.Strong",
-                  "nodes": Array [
-                    Object {
-                      "$class": "org.accordproject.ciceromark@0.6.0.Variable",
-                      "name": "sku",
-                      "value": "\\"WIDGET-2000\\"",
-                    },
-                  ],
-                },
-                Object {
-                  "$class": "org.accordproject.commonmark@0.5.0.Text",
-                  "nodes": Array [],
-                  "text": " : ",
-                },
-                Object {
-                  "$class": "org.accordproject.commonmark@0.5.0.Emph",
-                  "nodes": Array [
-                    Object {
-                      "$class": "org.accordproject.ciceromark@0.6.0.Variable",
-                      "name": "amount",
-                      "value": "10",
-                    },
-                  ],
-                },
-              ],
-            },
-          ],
-        },
-        Object {
-          "$class": "org.accordproject.commonmark@0.5.0.Item",
-          "nodes": Array [
-            Object {
-              "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
-              "nodes": Array [
-                Object {
-                  "$class": "org.accordproject.commonmark@0.5.0.Strong",
-                  "nodes": Array [
-                    Object {
-                      "$class": "org.accordproject.ciceromark@0.6.0.Variable",
-                      "name": "sku",
-                      "value": "\\"DOODAH-X\\"",
-                    },
-                  ],
-                },
-                Object {
-                  "$class": "org.accordproject.commonmark@0.5.0.Text",
-                  "nodes": Array [],
-                  "text": " : ",
-                },
-                Object {
-                  "$class": "org.accordproject.commonmark@0.5.0.Emph",
-                  "nodes": Array [
-                    Object {
-                      "$class": "org.accordproject.ciceromark@0.6.0.Variable",
-                      "name": "amount",
-                      "value": "3",
-                    },
-                  ],
-                },
-              ],
-            },
-          ],
-        },
-        Object {
           "$class": "org.accordproject.commonmark@0.5.0.List",
+          "nodes": Array [
+            Object {
+              "$class": "org.accordproject.commonmark@0.5.0.Item",
+              "nodes": Array [
+                Object {
+                  "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
+                  "nodes": Array [
+                    Object {
+                      "$class": "org.accordproject.commonmark@0.5.0.Strong",
+                      "nodes": Array [
+                        Object {
+                          "$class": "org.accordproject.ciceromark@0.6.0.Variable",
+                          "name": "sku",
+                          "value": "\\"WIDGET-2000\\"",
+                        },
+                      ],
+                    },
+                    Object {
+                      "$class": "org.accordproject.commonmark@0.5.0.Text",
+                      "nodes": Array [],
+                      "text": " : ",
+                    },
+                    Object {
+                      "$class": "org.accordproject.commonmark@0.5.0.Emph",
+                      "nodes": Array [
+                        Object {
+                          "$class": "org.accordproject.ciceromark@0.6.0.Variable",
+                          "name": "amount",
+                          "value": "10",
+                        },
+                      ],
+                    },
+                  ],
+                },
+              ],
+            },
+            Object {
+              "$class": "org.accordproject.commonmark@0.5.0.Item",
+              "nodes": Array [
+                Object {
+                  "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
+                  "nodes": Array [
+                    Object {
+                      "$class": "org.accordproject.commonmark@0.5.0.Strong",
+                      "nodes": Array [
+                        Object {
+                          "$class": "org.accordproject.ciceromark@0.6.0.Variable",
+                          "name": "sku",
+                          "value": "\\"DOODAH-X\\"",
+                        },
+                      ],
+                    },
+                    Object {
+                      "$class": "org.accordproject.commonmark@0.5.0.Text",
+                      "nodes": Array [],
+                      "text": " : ",
+                    },
+                    Object {
+                      "$class": "org.accordproject.commonmark@0.5.0.Emph",
+                      "nodes": Array [
+                        Object {
+                          "$class": "org.accordproject.ciceromark@0.6.0.Variable",
+                          "name": "amount",
+                          "value": "3",
+                        },
+                      ],
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
           "tight": "true",
           "type": "bullet",
         },
@@ -536,37 +540,39 @@ return result;
               ],
             },
             Object {
-              "$class": "org.accordproject.commonmark@0.5.0.Item",
-              "nodes": Array [
-                Object {
-                  "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
-                  "nodes": Array [
-                    Object {
-                      "$class": "org.accordproject.ciceromark@0.6.0.Variable",
-                      "name": "this",
-                      "value": "\\"RED\\"",
-                    },
-                  ],
-                },
-              ],
-            },
-            Object {
-              "$class": "org.accordproject.commonmark@0.5.0.Item",
-              "nodes": Array [
-                Object {
-                  "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
-                  "nodes": Array [
-                    Object {
-                      "$class": "org.accordproject.ciceromark@0.6.0.Variable",
-                      "name": "this",
-                      "value": "\\"PINK\\"",
-                    },
-                  ],
-                },
-              ],
-            },
-            Object {
               "$class": "org.accordproject.commonmark@0.5.0.List",
+              "nodes": Array [
+                Object {
+                  "$class": "org.accordproject.commonmark@0.5.0.Item",
+                  "nodes": Array [
+                    Object {
+                      "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
+                      "nodes": Array [
+                        Object {
+                          "$class": "org.accordproject.ciceromark@0.6.0.Variable",
+                          "name": "this",
+                          "value": "\\"RED\\"",
+                        },
+                      ],
+                    },
+                  ],
+                },
+                Object {
+                  "$class": "org.accordproject.commonmark@0.5.0.Item",
+                  "nodes": Array [
+                    Object {
+                      "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
+                      "nodes": Array [
+                        Object {
+                          "$class": "org.accordproject.ciceromark@0.6.0.Variable",
+                          "name": "this",
+                          "value": "\\"PINK\\"",
+                        },
+                      ],
+                    },
+                  ],
+                },
+              ],
               "tight": "true",
               "type": "bullet",
             },
@@ -834,52 +840,54 @@ Object {
           ],
         },
         Object {
-          "$class": "org.accordproject.commonmark@0.5.0.Item",
-          "nodes": Array [
-            Object {
-              "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
-              "nodes": Array [
-                Object {
-                  "$class": "org.accordproject.ciceromark@0.6.0.Variable",
-                  "name": "this",
-                  "value": "\\"Tenzin\\"",
-                },
-              ],
-            },
-          ],
-        },
-        Object {
-          "$class": "org.accordproject.commonmark@0.5.0.Item",
-          "nodes": Array [
-            Object {
-              "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
-              "nodes": Array [
-                Object {
-                  "$class": "org.accordproject.ciceromark@0.6.0.Variable",
-                  "name": "this",
-                  "value": "\\"Isaac\\"",
-                },
-              ],
-            },
-          ],
-        },
-        Object {
-          "$class": "org.accordproject.commonmark@0.5.0.Item",
-          "nodes": Array [
-            Object {
-              "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
-              "nodes": Array [
-                Object {
-                  "$class": "org.accordproject.ciceromark@0.6.0.Variable",
-                  "name": "this",
-                  "value": "\\"Mia\\"",
-                },
-              ],
-            },
-          ],
-        },
-        Object {
           "$class": "org.accordproject.commonmark@0.5.0.List",
+          "nodes": Array [
+            Object {
+              "$class": "org.accordproject.commonmark@0.5.0.Item",
+              "nodes": Array [
+                Object {
+                  "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
+                  "nodes": Array [
+                    Object {
+                      "$class": "org.accordproject.ciceromark@0.6.0.Variable",
+                      "name": "this",
+                      "value": "\\"Tenzin\\"",
+                    },
+                  ],
+                },
+              ],
+            },
+            Object {
+              "$class": "org.accordproject.commonmark@0.5.0.Item",
+              "nodes": Array [
+                Object {
+                  "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
+                  "nodes": Array [
+                    Object {
+                      "$class": "org.accordproject.ciceromark@0.6.0.Variable",
+                      "name": "this",
+                      "value": "\\"Isaac\\"",
+                    },
+                  ],
+                },
+              ],
+            },
+            Object {
+              "$class": "org.accordproject.commonmark@0.5.0.Item",
+              "nodes": Array [
+                Object {
+                  "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
+                  "nodes": Array [
+                    Object {
+                      "$class": "org.accordproject.ciceromark@0.6.0.Variable",
+                      "name": "this",
+                      "value": "\\"Mia\\"",
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
           "tight": "true",
           "type": "bullet",
         },
@@ -1131,77 +1139,79 @@ return result;
           ],
         },
         Object {
-          "$class": "org.accordproject.commonmark@0.5.0.Item",
-          "nodes": Array [
-            Object {
-              "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
-              "nodes": Array [
-                Object {
-                  "$class": "org.accordproject.commonmark@0.5.0.Strong",
-                  "nodes": Array [
-                    Object {
-                      "$class": "org.accordproject.ciceromark@0.6.0.Variable",
-                      "name": "sku",
-                      "value": "\\"WIDGET-2000\\"",
-                    },
-                  ],
-                },
-                Object {
-                  "$class": "org.accordproject.commonmark@0.5.0.Text",
-                  "nodes": Array [],
-                  "text": " : ",
-                },
-                Object {
-                  "$class": "org.accordproject.commonmark@0.5.0.Emph",
-                  "nodes": Array [
-                    Object {
-                      "$class": "org.accordproject.ciceromark@0.6.0.Variable",
-                      "name": "amount",
-                      "value": "10",
-                    },
-                  ],
-                },
-              ],
-            },
-          ],
-        },
-        Object {
-          "$class": "org.accordproject.commonmark@0.5.0.Item",
-          "nodes": Array [
-            Object {
-              "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
-              "nodes": Array [
-                Object {
-                  "$class": "org.accordproject.commonmark@0.5.0.Strong",
-                  "nodes": Array [
-                    Object {
-                      "$class": "org.accordproject.ciceromark@0.6.0.Variable",
-                      "name": "sku",
-                      "value": "\\"DOODAH-X\\"",
-                    },
-                  ],
-                },
-                Object {
-                  "$class": "org.accordproject.commonmark@0.5.0.Text",
-                  "nodes": Array [],
-                  "text": " : ",
-                },
-                Object {
-                  "$class": "org.accordproject.commonmark@0.5.0.Emph",
-                  "nodes": Array [
-                    Object {
-                      "$class": "org.accordproject.ciceromark@0.6.0.Variable",
-                      "name": "amount",
-                      "value": "3",
-                    },
-                  ],
-                },
-              ],
-            },
-          ],
-        },
-        Object {
           "$class": "org.accordproject.commonmark@0.5.0.List",
+          "nodes": Array [
+            Object {
+              "$class": "org.accordproject.commonmark@0.5.0.Item",
+              "nodes": Array [
+                Object {
+                  "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
+                  "nodes": Array [
+                    Object {
+                      "$class": "org.accordproject.commonmark@0.5.0.Strong",
+                      "nodes": Array [
+                        Object {
+                          "$class": "org.accordproject.ciceromark@0.6.0.Variable",
+                          "name": "sku",
+                          "value": "\\"WIDGET-2000\\"",
+                        },
+                      ],
+                    },
+                    Object {
+                      "$class": "org.accordproject.commonmark@0.5.0.Text",
+                      "nodes": Array [],
+                      "text": " : ",
+                    },
+                    Object {
+                      "$class": "org.accordproject.commonmark@0.5.0.Emph",
+                      "nodes": Array [
+                        Object {
+                          "$class": "org.accordproject.ciceromark@0.6.0.Variable",
+                          "name": "amount",
+                          "value": "10",
+                        },
+                      ],
+                    },
+                  ],
+                },
+              ],
+            },
+            Object {
+              "$class": "org.accordproject.commonmark@0.5.0.Item",
+              "nodes": Array [
+                Object {
+                  "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
+                  "nodes": Array [
+                    Object {
+                      "$class": "org.accordproject.commonmark@0.5.0.Strong",
+                      "nodes": Array [
+                        Object {
+                          "$class": "org.accordproject.ciceromark@0.6.0.Variable",
+                          "name": "sku",
+                          "value": "\\"DOODAH-X\\"",
+                        },
+                      ],
+                    },
+                    Object {
+                      "$class": "org.accordproject.commonmark@0.5.0.Text",
+                      "nodes": Array [],
+                      "text": " : ",
+                    },
+                    Object {
+                      "$class": "org.accordproject.commonmark@0.5.0.Emph",
+                      "nodes": Array [
+                        Object {
+                          "$class": "org.accordproject.ciceromark@0.6.0.Variable",
+                          "name": "amount",
+                          "value": "3",
+                        },
+                      ],
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
           "tight": "true",
           "type": "bullet",
         },
@@ -1303,37 +1313,39 @@ return result;
               ],
             },
             Object {
-              "$class": "org.accordproject.commonmark@0.5.0.Item",
-              "nodes": Array [
-                Object {
-                  "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
-                  "nodes": Array [
-                    Object {
-                      "$class": "org.accordproject.ciceromark@0.6.0.Variable",
-                      "name": "this",
-                      "value": "\\"RED\\"",
-                    },
-                  ],
-                },
-              ],
-            },
-            Object {
-              "$class": "org.accordproject.commonmark@0.5.0.Item",
-              "nodes": Array [
-                Object {
-                  "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
-                  "nodes": Array [
-                    Object {
-                      "$class": "org.accordproject.ciceromark@0.6.0.Variable",
-                      "name": "this",
-                      "value": "\\"PINK\\"",
-                    },
-                  ],
-                },
-              ],
-            },
-            Object {
               "$class": "org.accordproject.commonmark@0.5.0.List",
+              "nodes": Array [
+                Object {
+                  "$class": "org.accordproject.commonmark@0.5.0.Item",
+                  "nodes": Array [
+                    Object {
+                      "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
+                      "nodes": Array [
+                        Object {
+                          "$class": "org.accordproject.ciceromark@0.6.0.Variable",
+                          "name": "this",
+                          "value": "\\"RED\\"",
+                        },
+                      ],
+                    },
+                  ],
+                },
+                Object {
+                  "$class": "org.accordproject.commonmark@0.5.0.Item",
+                  "nodes": Array [
+                    Object {
+                      "$class": "org.accordproject.commonmark@0.5.0.Paragraph",
+                      "nodes": Array [
+                        Object {
+                          "$class": "org.accordproject.ciceromark@0.6.0.Variable",
+                          "name": "this",
+                          "value": "\\"PINK\\"",
+                        },
+                      ],
+                    },
+                  ],
+                },
+              ],
               "tight": "true",
               "type": "bullet",
             },

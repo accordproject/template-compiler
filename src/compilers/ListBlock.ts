@@ -37,6 +37,9 @@ export class ListBlock extends AbstractComplexCompiler {
             const clone = makeCiceroMark(templateMarkNode?.nodes?.[0]) as IList;
             writeOpenGenerateScope(fw, level);
             fw.writeLine(level, `const result = ${JSON.stringify(clone)} as ${getTypeScriptType(templateMarkNode.$class)};`);
+            // Child nodes attach themselves to $result. Point it at the list so
+            // each item is added to the list rather than to the parent node.
+            fw.writeLine(level, '$result = result;');
             fw.writeLine(level, 'Runtime.peek($data).forEach( (item:any) => {');
             fw.writeLine(level, 'Runtime.push($data,item);');
             if(templateMarkNode.nodes?.[0].nodes?.[0]) {

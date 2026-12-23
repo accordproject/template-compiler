@@ -123,6 +123,7 @@ Runtime.push($data, data);
       Runtime.push($data, Runtime.peekProperty($data, 'middleNames', false));
       $result = (() => {
       const result = {"$class":"org.accordproject.commonmark@0.5.0.List","type":"bullet","tight":"true"} as CiceroMark.IListBlock;
+      $result = result;
       Runtime.peek($data).forEach( (item:any) => {
       Runtime.push($data,item);
          // start processing Item
@@ -520,6 +521,7 @@ Runtime.push($data, data);
       Runtime.push($data, Runtime.peekProperty($data, 'orders', false));
       $result = (() => {
       const result = {"$class":"org.accordproject.commonmark@0.5.0.List","type":"bullet","tight":"true"} as CiceroMark.IListBlock;
+      $result = result;
       Runtime.peek($data).forEach( (item:any) => {
       Runtime.push($data,item);
          // start processing Item
@@ -734,6 +736,7 @@ Runtime.push($data, data);
       Runtime.push($data, Runtime.peekProperty($data, 'favoriteColors', false));
       $result = (() => {
       const result = {"$class":"org.accordproject.commonmark@0.5.0.List","type":"bullet","tight":"true"} as CiceroMark.IListBlock;
+      $result = result;
       Runtime.peek($data).forEach( (item:any) => {
       Runtime.push($data,item);
          // start processing Item
