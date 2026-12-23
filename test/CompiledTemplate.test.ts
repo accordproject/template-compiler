@@ -71,6 +71,27 @@ describe('compiled template', () => {
         let ciceroMark = generator(data, CLAUSE_LIBRARY, {now});
         expect(ciceroMark).toMatchSnapshot();
 
+        // List blocks must keep their items. Previously each item was attached
+        // beside an empty list, so the list structure was lost.
+        type AgreementNode = { $class?: string, value?: string, nodes?: AgreementNode[] };
+        const findMiddleNames = (node: AgreementNode): AgreementNode | undefined => {
+            if (node.$class === 'org.accordproject.commonmark@0.5.0.List' &&
+                node.nodes?.[0]?.nodes?.[0]?.nodes?.[0]?.value === '"Tenzin"') {
+                return node;
+            }
+            for (const child of node.nodes ?? []) {
+                const found = findMiddleNames(child);
+                if (found) {
+                    return found;
+                }
+            }
+            return undefined;
+        };
+        const middleNames = findMiddleNames(ciceroMark as AgreementNode);
+        expect(middleNames?.nodes).toHaveLength(3);
+        expect(middleNames?.nodes?.map((item) => item.nodes?.[0]?.nodes?.[0]?.value))
+            .toEqual(['"Tenzin"', '"Isaac"', '"Mia"']);
+
         data.loyaltyStatus = {
             $class: 'test@1.0.0.LoyaltyStatus',
             level: 'Gold'
